@@ -19,9 +19,9 @@ During the lifetime of XP, Microsoft introduced Windows Desktop Search.  This na
 In Vista, support for metadata properties was refactored out of Explorer and Search into an extensible property system built into Windows and consumed by both. Specific formats are handled by Property Handlers, which support the standard property access interface carried forward from Windows Desktop Search.
 
 However, support for 'outside the file' storage was removed. Here's a quote from a blog entry from Vista’s beta period which appears to have been written by one of the developers:
-: In my opinion, XP was too aggressive in the way it handled properties.  It assumed everything was an OLE Compound Document, or failing that, would store data in NTFS secondary streams.  This works great for setting properties on arbitrary types, but it leads to a whole slew of other bugs, including several where a user's data is lost.
+> In my opinion, XP was too aggressive in the way it handled properties.  It assumed everything was an OLE Compound Document, or failing that, would store data in NTFS secondary streams.  This works great for setting properties on arbitrary types, but it leads to a whole slew of other bugs, including several where a user's data is lost.
 
-: Vista avoids this assumption.  Instead, property handlers are explicitly registered and are assumed to provide a stronger guarantee that if they are storing properties, they are storing them properly in the file itself._
+> Vista avoids this assumption.  Instead, property handlers are explicitly registered and are assumed to provide a stronger guarantee that if they are storing properties, they are storing them properly in the file itself.
 
 [http://blogs.msdn.com/b/benkaras/archive/2007/01/21/what-do-property-handlers-accomplish.aspx](http://blogs.msdn.com/b/benkaras/archive/2007/01/21/what-do-property-handlers-accomplish.aspx)
 
