@@ -17,7 +17,7 @@ To summarise, this package plugs into Windows at the following points:
 1. Registry entries are added per file extension for which metadata is to be added to link them to the property handler. 
 1. Registry entries are added per file extension for which metadata is to be added to link them to the context menu handler.
 1. Registry entries are added per file extension for which metadata is to be shown to specify the properties to be shown in the preview panel (PreviewDetails) and properties dialog (FullDetails).
-For the next level of detail about each of the executable components which make up the package, see;
+For the next level of detail about each of the executable components which make up the package, see:
 * [FileMetaPropertyHandler](FileMetaPropertyHandler) 
 * [FileMetaContextMenuHandler](FileMetaContextMenuHandler)
 * [FileMetaAssociationManager](FileMetaAssociationManager) 
