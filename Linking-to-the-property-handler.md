@@ -1,4 +1,4 @@
-The Property handler for extension is registered as follows:
+The Property handler for the extension is registered as follows:
 
     `Windows Registry Editor Version 5.00
 
