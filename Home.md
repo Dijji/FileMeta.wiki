@@ -15,6 +15,7 @@
 
 ### Building and Setup
 * [Building](Building)
+* [Testing](Testing)
 * [32-bit and 64-bit](32-bit-and-64-bit)
 * [Deployment](Deployment)
 * [Server deployment](Server-deployment) 
