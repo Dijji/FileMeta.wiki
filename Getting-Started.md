@@ -10,4 +10,4 @@ Or, if you don't like all those dire download warnings (and I don't), grab the s
 
 I will close with a handy tip for Windows 8 and Windows 10 users. Because Explorer remembers the settings for an extension when it reads them, it is sometimes necessary to restart Explorer after having made changes using the File Association Manager. In Windows 8 and 10, Task Manager makes this really easy. If you select Windows Explorer in the list of running Apps, the button at the lower right will restart all instances of Explorer at a stroke:
 
-![](Getting Started_ restart.png)
+![](https://user-images.githubusercontent.com/27084934/32366936-314727b6-c078-11e7-97dd-5f8dfa0546ce.PNG)
