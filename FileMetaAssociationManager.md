@@ -9,13 +9,13 @@ For a description of how to use the FileMetaAssociationManager,  see [Using the 
 
 These pages describe the modifications the File Meta Association Manager 1.3 and below make to the registry:
 
-[Linking to the property handler](Linking-to-the-property-handler) 
-[Linking to the context menu handler](Linking-to-the-context-menu-handler)
-[PreviewDetails and FullDetails](PreviewDetails-and-FullDetails) 
+* [Linking to the property handler](Linking-to-the-property-handler) 
+* [Linking to the context menu handler](Linking-to-the-context-menu-handler)
+* [PreviewDetails and FullDetails](PreviewDetails-and-FullDetails) 
 
 These pages describe the modifications the File Meta Association Manager 1.4 and later make to the registry:
 
-[Linking to the property handler 1.4](Linking-to-the-property-handler-1.4) 
-[Linking to the context menu handler 1.4](Linking-to-the-context-menu-handler-1.4)
-[PreviewDetails InfoTip and FullDetails 1.4](PreviewDetails-InfoTip-and-FullDetails-1.4)
+* [Linking to the property handler 1.4](Linking-to-the-property-handler-1.4) 
+* [Linking to the context menu handler 1.4](Linking-to-the-context-menu-handler-1.4)
+* [PreviewDetails InfoTip and FullDetails 1.4](PreviewDetails-InfoTip-and-FullDetails-1.4)
 
