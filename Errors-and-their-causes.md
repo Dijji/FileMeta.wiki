@@ -1,4 +1,3 @@
-# Errors and their causes
 Errors, when they occur, usually seem to show up at the first attempt to save a metadata property that has been edited in Windows Explorer. This page describes the errors that have been reported, and what turned out to be their causes.
 ## 0x80030003
 0x80030003 is STG_E_PATHNOTFOUND, which typically produces the message “The path %1 could not be found.”.  The ‘%1’ is a placeholder for the path that couldn't be found, but, unfortunately it’s often not filled in.
