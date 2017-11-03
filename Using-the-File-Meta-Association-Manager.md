@@ -1,4 +1,3 @@
-# Using the File Meta Association Manager
 This page describes the File Meta Association Manager in version 1.4.  Earlier versions have a subset of the same capability:  version 1.3 did not support extending existing property handlers or Info Tips;  version 1.2 and before did not support custom profiles.
 
 The job of the File Meta Association Manager is to configure the extensions to which metadata is to be added.  File Metadata  has no effect on extension until it has been configured. Here is the main screen:
