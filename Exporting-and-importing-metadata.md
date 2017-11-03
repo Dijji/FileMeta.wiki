@@ -19,8 +19,8 @@ A good place to look for examples of its use in batch files is the test script, 
 
 Here is the full set of options: 
 
-   FileMeta  {-d|-i|-e}{ \[-c](-c) \[-f=<directory name>](-f=_directory-name_) \[-x=<file name>](-x=_file-name_) \[-p](-p)
-             \[--](--) \[--version](--version) \[-h](-h) <file name> ...}
+   FileMeta  {-d|-i|-e} \[-c](-c) \[-f=<directory name>](-f=_directory-name_) \[-x=<file name>](-x=_file-name_) \[-p](-p)
+             \[--](--) \[--version](--version) \[-h](-h) <file name> ...
 
 Where: 
 
