@@ -2,8 +2,8 @@ Command line support for exporting, importing or deleting File Meta metadata pro
 
 Here are some examples of how to use it:
 
-	`FileMeta.exe -e -x=props.xml myfile.txt `
-	`FileMeta.exe -i -x=props.xml mynewfile.txt `
+	FileMeta.exe -e -x=props.xml myfile.txt
+	FileMeta.exe -i -x=props.xml mynewfile.txt
 will export the properties from myfile.txt to an XML file called props.xml, then import them again to a file called mynewfile.txt
 
 	`FileMeta.exe -e -f=xml *.txt `
