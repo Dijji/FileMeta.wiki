@@ -4,7 +4,7 @@ The Context Menu handling is pretty much boilerplate, and is taken from the Micr
 
 The XML handling is provided by [RapidXML](http://rapidxml.sourceforge.net/). An example of exported metadata is:
 
-	`<Metadata>
+	<Metadata>
 		<Storage Description="SummaryInformation" 
 			FormatID="{F29F85E0-4FF9-1068-AB91-08002B27B3D9}">
 			<Property Name="System.Document.DateCreated" Id="12"
@@ -18,7 +18,7 @@ The XML handling is provided by [RapidXML](http://rapidxml.sourceforge.net/). An
 				<Value>acomment</Value>
 			</Property>
 		</Storage>
-	</Metadata>`
+	</Metadata>
 
 The FormatID is a GUID known to the system, as described here that identifies a property storage. In the pre-Vista API, IPropertySetStorage  is used to access all property storages, and IPropertyStorage  an individual storage within that set, each storage having its own FormatID.  The corresponding friendly name for the storage is given in the description attribute, which is not read on import. The Vista and later IPropertyStore  interface accesses all storages with a single interface, but still uses the combination FormatID and Id as unique property identifier.
 
