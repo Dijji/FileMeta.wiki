@@ -42,12 +42,14 @@ The **list** command produces a table of the associated extensions, for example:
 The data is tab-delimited, to make it easier to, say, import into Excel, or parse with another program.
 
 The **remove** command simply removes the File Meta association from the specified extension or extensions, for example:
+
 	FileMetaAssoc.exe -r .txt 
 	FileMetaAssoc.exe -r .txt .bmp 
 
 This command will only work if is run from an environment that has Administrator privileges. The program itself will never prompt for escalation.
 
 The **add** command is the most complex, as it requires a profile, and optionally a definition file, to be specified, for example:
+
 	FileMetaAssoc.exe -a -p=simple .txt 
 	FileMetaAssoc.exe -a -p="office dsofile" .pdf
 	FileMetaAssoc.exe -a -p=.bmp -d="D:\Configs\SavedState.xml" .bmp  
