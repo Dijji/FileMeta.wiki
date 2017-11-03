@@ -33,5 +33,5 @@ FileMetaContextMenuHandler also provides standard support for COM registration.
 These pages describe the modifications the File Meta Association Manager makes to the registry for the context menu handler:
 
 * [Linking to the context menu handler](Linking-to-the-context-menu-handler), for versions up to 1.3
-* [Linking to the context menu handler 1.4](Linking-to-the-context-menu-handler-1.4), for version 1.4
+* [Linking to the context menu handler 1.4 and later](Linking-to-the-context-menu-handler-1.4), for version 1.4 onwards
 
