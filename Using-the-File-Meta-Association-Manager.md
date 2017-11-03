@@ -2,7 +2,7 @@ This page describes the File Meta Association Manager in version 1.4.  Earlier v
 
 The job of the File Meta Association Manager is to configure the extensions to which metadata is to be added.  File Metadata  has no effect on extension until it has been configured. Here is the main screen:
 
-![](https://user-images.githubusercontent.com/27084934/32366956-4c28e614-c078-11e7-87dc-1b9e3dc52ce5.JPG)
+![using the file meta association manager_fileassociation14](https://user-images.githubusercontent.com/27084934/32366956-4c28e614-c078-11e7-87dc-1b9e3dc52ce5.JPG)
 
 To add metadata for an extension, the steps are:
 
@@ -33,7 +33,7 @@ To remove the File Meta handler, select an extension to which it has been applie
 ## Custom profiles
 Custom profiles are managed in the custom profiles window, opened by clicking the Custom Profiles button in the main window.  The custom profiles window  is shown below:
 
-![](https://user-images.githubusercontent.com/27084934/32366950-45e42e12-c078-11e7-94c1-d59a5c49db52.JPG)
+![using the file meta association manager_customprofile14](https://user-images.githubusercontent.com/27084934/32366950-45e42e12-c078-11e7-94c1-d59a5c49db52.JPG)
 
 Use this screen as follows:
 * Choose a profile to work with
