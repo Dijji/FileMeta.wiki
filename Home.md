@@ -1,4 +1,5 @@
 ### What is it and how does it work?
+* [Overview](Overview)
 * [XP, Vista and File Metadata](XP,-Vista-and-File-Metadata)
 * [What you see](What-you-see)
 * [Using the File Meta Association Manager](Using-the-File-Meta-Association-Manager)
