@@ -22,3 +22,17 @@ Version 1.6 will support this change in Windows 10 behaviour in two ways:
 2. Support export of metadata properties from the body of affected extensions. Unfortunately, import will not be possible because there is no way of distinguishing added properties such as tags from properties that should not be changed, such as shutter speeds in photographs.
 ### Writable properties
 The table below gives the number of writable properties for a sample of the affected extensions.
+| Extension  | Writable properties |
+| ------------- | ------------- |
+| .wav |  282 | 
+| .mp3 |  271 | 
+| .wma |  271 | 
+| .jpg |  278 | 
+| .avi |  278 | 
+| .mpeg |  272 | 
+| .mkv |  277 | 
+| .wmv |  285 | 
+| .flv |  278 | 
+| .lnk |  272 | 
+| .flac |  279 | 
+| .mp4 |  276 | 
