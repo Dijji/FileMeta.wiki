@@ -21,19 +21,21 @@ Version 1.6 will support this change in Windows 10 behaviour in two ways:
 1. Recognise when the File Metadata handler cannot be installed effectively, and warn the Association Manager user that only the profile is taking effect.
 2. Support export of metadata properties from the body of affected extensions. Unfortunately, import will not be possible because there is no way of distinguishing added properties such as tags from properties that should not be changed, such as shutter speeds in photographs.
 ### Writable properties
-The table below gives the number of writable properties for a sample of the affected extensions.
+The table below gives the number of writable properties out of 882 tested for a sample of the affected extensions.
 
 | Extension  | Writable properties |
 | ------------- | ------------- |
-| .wav |  282 | 
-| .mp3 |  271 | 
-| .wma |  271 | 
-| .jpg |  278 | 
-| .avi |  278 | 
-| .mpeg |  272 | 
-| .mkv |  277 | 
-| .wmv |  285 | 
-| .flv |  278 | 
-| .lnk |  272 | 
-| .flac |  279 | 
-| .mp4 |  276 | 
+| .wav | 600 | 
+| .mp3 | 611 | 
+| .wma | 611 | 
+| .avi | 604 | 
+| .mpeg | 610 | 
+| .mkv | 605 | 
+| .wmv | 597 | 
+| .flv | 604 | 
+| .flac | 603 | 
+| .mp4 | 606 | 
+
+### Affected extensions
+On one of my machines, with Windows and Office installed, I ran a test on all extensions with a property handler installed to see which could be extended with the File Metadata property handler. The results are given in the following table:
+
