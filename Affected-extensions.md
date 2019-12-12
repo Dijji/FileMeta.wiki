@@ -1,3 +1,5 @@
+The table below shows which of the property handlers installed on a fairly typical Windows 10 and Office system can be extended by the File Metadata property handler.
+
 | Extension  | Add Handler | Installed Handler | 
 | ------------- | ------------- | ------------- | 
 | .3fr |  Ok |  IPropertyStore Handler for Images | 
@@ -12,7 +14,7 @@
 | .adts |  Blocked |  MF ADTS Property Handler | 
 | .appref-ms |  Ok |  ShellLink for Application References | 
 | .ari |  Ok |  IPropertyStore Handler for Images | 
-| .arw |  Ok |  C:\Windows\System32\WindowsCodecsRaw| .dll | 
+| .arw |  Ok |  C:\\System32\WindowsCodecsRaw| .dll | 
 | .asf |  Blocked |  MF ASF Property Handler | 
 | .avci |  Ok |  IPropertyStore Handler for Images | 
 | .avcs |  Ok |  IPropertyStore Handler for Images | 
@@ -22,7 +24,6 @@
 | .bay |  Ok |  IPropertyStore Handler for Images | 
 | .bmp |  Ok |  IPropertyStore Handler for Images | 
 | .cap |  Ok |  IPropertyStore Handler for Images | 
-| .contact |  Exception |  | .contact shell extension handler | 
 | .cpl |  Ok |  Windows Shell | 
 | .cr2 |  Ok |  C:\Windows\System32\WindowsCodecsRaw| .dll | 
 | .cr3 |  Ok |  IPropertyStore Handler for Images | 
@@ -56,7 +57,6 @@
 | .flv |  Blocked |  {0BC89361-F8E4-459F-9024-3EE43D942676} | 
 | .fon |  Ok |  Windows Shell | 
 | .gif |  Ok |  IPropertyStore Handler for Images | 
-| .group |  Exception |  | .group shell extension handler | 
 | .heic |  Ok |  IPropertyStore Handler for Images | 
 | .heics |  Ok |  IPropertyStore Handler for Images | 
 | .heif |  Ok |  IPropertyStore Handler for Images | 
