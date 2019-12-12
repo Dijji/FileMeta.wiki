@@ -12,7 +12,7 @@ File Metadata thinks that all is well. It has successfully installed its propert
 The first symptom is that if the File Metadata context menu is used to export the metadata, the result is an empty file, because none of the properties updated were written to the alternate stream.
 
 The second symptom is that not all properties can be written to the file, because the only properties that can be written are those where the property handler understands how to store the value in the native format of the file. For something like a .txt file, there is no standard handler, because there is nowhere to put any property values. For something like .mpg, the format includes ways of storing user data. Fortunately, although samples that I have taken, the Microsoft provided property handlers will store most properties (around 600 out of 800 or so defined by the system).
-### The current situation.
+### The current situation
 Things actually mostly work for the affected extensions. Profiles still work, and the vast majority of properties can still be written. The major loss of functionality is that properties cannot be exported.
 
 The biggest difference is that property values are written to the body of the file. On the one hand, this reduces the chances of them being lost. On the other, it means every property change changes the file size and modified date.
