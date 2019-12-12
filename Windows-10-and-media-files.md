@@ -5,7 +5,7 @@ File Metadata works by providing a property handler that stores metadata propert
 
 Explorer and other programs gain access to the property handler for an extension by pointing Windows to a particular file and asking it for a property store interface. The expectation is that Windows looks at the registry key, instantiates the property handler that it points to, tells it what file to look at, and passes it to the calling program.
 ### The problem 
-A change has been made to Windows at some point in the last couple of years where, for certain extensions, when asked for access to the property store for a file via its API, Windows ignores whatever the registry says is the property handler for the extension, and returns the built-in property handler in all cases.
+A change has been made to Windows at some point in the last couple of years where, for certain extensions, when asked for access to the property store for a file via its API (SHGetPropertyStoreFromParsingName, should you be interested), Windows ignores whatever the registry says is the property handler for the extension, and returns the built-in property handler in all cases.
 ### The consequences
 File Metadata thinks that all is well. It has successfully installed its property handler. It is just that nobody ever uses it. Instead, the Windows provided property handler is used, which writes updated properties to the main body of the file itself. 
 
