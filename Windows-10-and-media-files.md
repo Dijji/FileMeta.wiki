@@ -37,5 +37,5 @@ The table below gives the number of writable properties out of 882 tested for a 
 | .mp4 | 606 | 
 
 ### Affected extensions
-On one of my machines, with Windows and Office installed, I ran a test on all extensions with a property handler installed to see which could be extended with the File Metadata property handler. The results are given [here](…/…/wiki/Affected-extensions).
+On one of my machines, with Windows and Office installed, I ran a test on all extensions with a property handler installed to see which could be extended with the File Metadata property handler. The results are given [here](../../wiki/Affected-extensions).
 
