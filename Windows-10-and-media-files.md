@@ -1,0 +1,1 @@
+Several recent Issues (e.g. #72, #56) have noted that File Metadata 1.5 does not work as expected with some media files. This has now been thoroughly investigated, and this page describes the results.
