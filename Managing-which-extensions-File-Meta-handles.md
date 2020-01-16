@@ -6,31 +6,31 @@ Here is the full set of options:
 
 Where:
 
-   -l, --list
-      List all extensions with the File Meta property handler
-   -- OR --
-   -a, --add
-      Add the File Meta property handler for the specified extension(s)
-      (Requires administrator privileges)
-   -- OR --
-   -r, --remove
-      Remove the File Meta property handler from the specified extension(s)
-      (Requires administrator privileges)
-   -- OR --
-   -h, --help
-      Display this help
+   -l, --list  
+      List all extensions with the File Meta property handler  
+   -- OR --  
+   -a, --add  
+      Add the File Meta property handler for the specified extension(s)  
+      (Requires administrator privileges)  
+   -- OR --  
+   -r, --remove  
+      Remove the File Meta property handler from the specified extension(s)  
+      (Requires administrator privileges)  
+   -- OR --  
+   -h, --help  
+      Display this help  
 
-   -p=\<profile name\>, --profile=\<profile name\>
+   -p=\<profile name\>, --profile=\<profile name\>  
       Profile to be used for -add
 
-   --d=\<definition file name\>, --definitions=\<definition file name\>
+   --d=\<definition file name\>, --definitions=\<definition file name\>  
       Profile definitions file to be used for -add
 
-   -m, --merge (new in version 1.6)
-      If set, -add merges any existing settings into a new profile.
-      Otherwise, extension settings are overwritten with those from the profile
+   -m, --merge (new in version 1.6)  
+      If set, -add merges any existing settings into a new profile, producing the same final result as the graphical Association Manager.  
+      Otherwise, extension settings are overwritten with those from the profile, useful when propagating settings to other PCs from a master configuration  
 
-   <extension>
+   \<extension...\>   
       One or more target extensions for -add or -remove, for example, .txt
 
 Here are some notes on how to use it:
