@@ -14,7 +14,7 @@ Where:
       (Requires administrator privileges)  
    -- OR --  
    -r, --remove  
-      Remove the File Meta property handler from the specified extension(s)  
+      Remove the File Meta property handler from the specified(s)  
       (Requires administrator privileges)  
    -- OR --  
    -h, --help  
@@ -28,7 +28,7 @@ Where:
 
    -m, --merge (new in version 1.6)  
       If set, -add merges any existing settings into a new profile, producing the same final result as the graphical Association Manager.  
-      Otherwise, extension settings are overwritten with those from the profile, useful when propagating settings to other PCs from a master configuration  
+      Otherwise, profile settings are applied to the extension, leaving the profile unchanged, useful when propagating settings to other PCs from a master configuration  
 
    \<extension...\>   
       One or more target extensions for -add or -remove, for example, .txt
