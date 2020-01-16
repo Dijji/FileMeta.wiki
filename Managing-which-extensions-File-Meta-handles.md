@@ -1,9 +1,8 @@
 Command line support for managing which extensions File Meta handles is provided by FileMetaAssoc.exe (installed in the program files folder 'File Metadata').
 
 Here is the full set of options:
-
-   FileMetaAssoc.exe {-l|-a|-r|-h} \[-p=<profile name>](-p=_profile-name_)
-                     \[-d=<definition file name>](-d=_definition-file-name_) \[<extension> ...](_extension_-...)
+   FileMetaAssoc.exe {-l|-a|-r|-h} \[-p=_profile-name_\]
+                     \[-d=_definition-file-name_\] \[-m] \[_extension_...\]
 
 Where:
 
@@ -21,11 +20,15 @@ Where:
    -h, --help
       Display this help
 
-   -p=<profile name>, --profile=<profile name>
+   -p=\<profile name\>, --profile=\<profile name\>
       Profile to be used for -add
 
-   --d=<definition file name>, --definitions=<definition file name>
+   --d=\<definition file name\>, --definitions=\<definition file name\>
       Profile definitions file to be used for -add
+
+   -m, --merge (new in version 1.6)
+      If set, -add merges any existing settings into a new profile.
+      Otherwise, extension settings are overwritten with those from the profile
 
    <extension>
       One or more target extensions for -add or -remove, for example, .txt
